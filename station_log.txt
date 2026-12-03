@@ -1,0 +1,19 @@
+[2026-11-23 19:11:15] QUEUED_PRIORITY  | Train: 12951  | Name: rajdhani             | P1 - VIP / EMERGENCY | Waiting Queue
+[2026-11-23 19:11:15] ALLOTTED         | Train: 12951  | Name: rajdhani             | P1 - VIP / EMERGENCY | Platform: 1
+[2026-11-23 19:11:42] QUEUED_NORMAL    | Train: 19015  | Name: passanger            | P3 - NORMAL          | Waiting Queue
+[2026-11-23 19:11:42] ALLOTTED         | Train: 19015  | Name: passanger            | P3 - NORMAL          | Platform: 2
+[2026-11-23 19:14:05] DEPARTED         | Train: 12951  | Name: rajdhani             | P1 - VIP / EMERGENCY | Platform: 1
+[2026-11-23 19:16:02] QUEUED_NORMAL    | Train: 12002  | Name: shatabdi             | P3 - NORMAL          | Waiting Queue
+[2026-11-23 19:16:02] ALLOTTED         | Train: 12002  | Name: shatabdi             | P3 - NORMAL          | Platform: 1
+[2026-11-23 19:28:03] QUEUED_PRIORITY  | Train: 12951  | Name: rajdhani             | P1 - VIP / EMERGENCY | Waiting Queue
+[2026-11-23 19:28:03] ALLOTTED         | Train: 12951  | Name: rajdhani             | P1 - VIP / EMERGENCY | Platform: 1
+[2026-11-23 19:33:18] QUEUED_NORMAL    | Train: 3      | Name: rajdhandi            | P3 - NORMAL          | Waiting Queue
+[2026-11-23 19:33:18] ALLOTTED         | Train: 3      | Name: rajdhandi            | P3 - NORMAL          | Platform: 2
+[2026-11-23 19:34:46] QUEUED_NORMAL    | Train: 12951  | Name: rajdhani             | P3 - NORMAL          | Waiting Queue
+[2026-11-23 19:34:46] ALLOTTED         | Train: 12951  | Name: rajdhani             | P3 - NORMAL          | Platform: 3
+[2026-11-23 19:43:41] QUEUED_NORMAL    | Train: 12361  | Name: rajdhani             | P3 - NORMAL          | Waiting Queue
+[2026-11-23 19:43:41] ALLOTTED         | Train: 12361  | Name: rajdhani             | P3 - NORMAL          | Platform: 1
+[2026-11-23 19:46:20] QUEUED_NORMAL    | Train: 45732  | Name: rajdhani             | P3 - NORMAL          | Waiting Queue
+[2026-11-23 19:46:20] ALLOTTED         | Train: 45732  | Name: rajdhani             | P3 - NORMAL          | Platform: 1
+[2026-12-03 20:24:40] QUEUED_NORMAL    | Train: 2      | Name: 3                    | P3 - NORMAL          | Waiting Queue
+[2026-12-03 20:24:40] ALLOTTED         | Train: 2      | Name: 3                    | P3 - NORMAL          | Platform: 1
